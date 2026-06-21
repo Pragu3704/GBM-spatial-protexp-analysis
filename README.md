@@ -1,4 +1,4 @@
-# spatial scRNA integration for GBM samples
+# spatial-scRNA integration for GBM samples
 
 This project was created to first individually analyse scRNA and spatial RNA datasets, followed by integrative analyses to transfer cell-type annotations, identify spatially localised cellular populations, and investigate cell–cell interactions.
 
